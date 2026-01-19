@@ -1,0 +1,721 @@
+{
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "debian",
+    "documentNamespace": "https",
+    "packages": [
+        {
+            "SPDXID": "SPDXRef-adduser",
+            "name": "adduser",
+            "versionInfo": "3.134",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-apt",
+            "name": "apt",
+            "versionInfo": "2.6.1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-base-files",
+            "name": "base-files",
+            "versionInfo": "12.4+deb12u7",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-base-passwd",
+            "name": "base-passwd",
+            "versionInfo": "3.6.1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-bash",
+            "name": "bash",
+            "versionInfo": "5.2.15-2+b7",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-bsdutils",
+            "name": "bsdutils",
+            "versionInfo": "1:2.38.1-5+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-coreutils",
+            "name": "coreutils",
+            "versionInfo": "9.1-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-dash",
+            "name": "dash",
+            "versionInfo": "0.5.12-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-debconf",
+            "name": "debconf",
+            "versionInfo": "1.5.82",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-debian-archive-keyring",
+            "name": "debian-archive-keyring",
+            "versionInfo": "2023.3+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-debianutils",
+            "name": "debianutils",
+            "versionInfo": "5.7-0.5~deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-diffutils",
+            "name": "diffutils",
+            "versionInfo": "1:3.8-4",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-dpkg",
+            "name": "dpkg",
+            "versionInfo": "1.21.22",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-e2fsprogs",
+            "name": "e2fsprogs",
+            "versionInfo": "1.47.0-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-findutils",
+            "name": "findutils",
+            "versionInfo": "4.9.0-4",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-gcc-12-base",
+            "name": "gcc-12-base",
+            "versionInfo": "12.2.0-14",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-gpgv",
+            "name": "gpgv",
+            "versionInfo": "2.2.40-1.1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-grep",
+            "name": "grep",
+            "versionInfo": "3.8-5",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-gzip",
+            "name": "gzip",
+            "versionInfo": "1.12-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-hostname",
+            "name": "hostname",
+            "versionInfo": "3.23+nmu1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-init-system-helpers",
+            "name": "init-system-helpers",
+            "versionInfo": "1.65.2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libacl1",
+            "name": "libacl1",
+            "versionInfo": "2.3.1-3",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libapt-pkg6.0",
+            "name": "libapt-pkg6.0",
+            "versionInfo": "2.6.1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libattr1",
+            "name": "libattr1",
+            "versionInfo": "1:2.5.1-4",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libaudit-common",
+            "name": "libaudit-common",
+            "versionInfo": "1:3.0.9-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libaudit1",
+            "name": "libaudit1",
+            "versionInfo": "1:3.0.9-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libblkid1",
+            "name": "libblkid1",
+            "versionInfo": "2.38.1-5+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libbz2-1.0",
+            "name": "libbz2-1.0",
+            "versionInfo": "1.0.8-5+b1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libc-bin",
+            "name": "libc-bin",
+            "versionInfo": "2.36-9+deb12u8",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libc6",
+            "name": "libc6",
+            "versionInfo": "2.36-9+deb12u8",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libcap-ng0",
+            "name": "libcap-ng0",
+            "versionInfo": "0.8.3-1+b3",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libcap2",
+            "name": "libcap2",
+            "versionInfo": "1:2.66-4",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libcom-err2",
+            "name": "libcom-err2",
+            "versionInfo": "1.47.0-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libcrypt1",
+            "name": "libcrypt1",
+            "versionInfo": "1:4.4.33-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libdb5.3",
+            "name": "libdb5.3",
+            "versionInfo": "5.3.28+dfsg2-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libdebconfclient0",
+            "name": "libdebconfclient0",
+            "versionInfo": "0.270",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libext2fs2",
+            "name": "libext2fs2",
+            "versionInfo": "1.47.0-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libffi8",
+            "name": "libffi8",
+            "versionInfo": "3.4.4-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libgcc-s1",
+            "name": "libgcc-s1",
+            "versionInfo": "12.2.0-14",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libgcrypt20",
+            "name": "libgcrypt20",
+            "versionInfo": "1.10.1-3",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libgmp10",
+            "name": "libgmp10",
+            "versionInfo": "2:6.2.1+dfsg1-1.1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libgnutls30",
+            "name": "libgnutls30",
+            "versionInfo": "3.7.9-2+deb12u3",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libgpg-error0",
+            "name": "libgpg-error0",
+            "versionInfo": "1.46-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libhogweed6",
+            "name": "libhogweed6",
+            "versionInfo": "3.8.1-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libidn2-0",
+            "name": "libidn2-0",
+            "versionInfo": "2.3.3-1+b1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-liblz4-1",
+            "name": "liblz4-1",
+            "versionInfo": "1.9.4-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-liblzma5",
+            "name": "liblzma5",
+            "versionInfo": "5.4.1-0.2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libmd0",
+            "name": "libmd0",
+            "versionInfo": "1.0.4-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libmount1",
+            "name": "libmount1",
+            "versionInfo": "2.38.1-5+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libnettle8",
+            "name": "libnettle8",
+            "versionInfo": "3.8.1-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libp11-kit0",
+            "name": "libp11-kit0",
+            "versionInfo": "0.24.1-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libpam-modules",
+            "name": "libpam-modules",
+            "versionInfo": "1.5.2-6+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libpam-modules-bin",
+            "name": "libpam-modules-bin",
+            "versionInfo": "1.5.2-6+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libpam-runtime",
+            "name": "libpam-runtime",
+            "versionInfo": "1.5.2-6+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libpam0g",
+            "name": "libpam0g",
+            "versionInfo": "1.5.2-6+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libpcre2-8-0",
+            "name": "libpcre2-8-0",
+            "versionInfo": "10.42-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libseccomp2",
+            "name": "libseccomp2",
+            "versionInfo": "2.5.4-1+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libselinux1",
+            "name": "libselinux1",
+            "versionInfo": "3.4-1+b6",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libsemanage-common",
+            "name": "libsemanage-common",
+            "versionInfo": "3.4-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libsemanage2",
+            "name": "libsemanage2",
+            "versionInfo": "3.4-1+b5",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libsepol2",
+            "name": "libsepol2",
+            "versionInfo": "3.4-2.1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libsmartcols1",
+            "name": "libsmartcols1",
+            "versionInfo": "2.38.1-5+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libss2",
+            "name": "libss2",
+            "versionInfo": "1.47.0-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libstdc++6",
+            "name": "libstdc++6",
+            "versionInfo": "12.2.0-14",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libsystemd0",
+            "name": "libsystemd0",
+            "versionInfo": "252.30-1~deb12u2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libtasn1-6",
+            "name": "libtasn1-6",
+            "versionInfo": "4.19.0-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libtinfo6",
+            "name": "libtinfo6",
+            "versionInfo": "6.4-4",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libudev1",
+            "name": "libudev1",
+            "versionInfo": "252.30-1~deb12u2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libunistring2",
+            "name": "libunistring2",
+            "versionInfo": "1.0-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libuuid1",
+            "name": "libuuid1",
+            "versionInfo": "2.38.1-5+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libxxhash0",
+            "name": "libxxhash0",
+            "versionInfo": "0.8.1-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-libzstd1",
+            "name": "libzstd1",
+            "versionInfo": "1.5.4+dfsg2-5",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-login",
+            "name": "login",
+            "versionInfo": "1:4.13+dfsg1-1+b1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-logsave",
+            "name": "logsave",
+            "versionInfo": "1.47.0-2",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-mawk",
+            "name": "mawk",
+            "versionInfo": "1.3.4.20200120-3.1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-mount",
+            "name": "mount",
+            "versionInfo": "2.38.1-5+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-ncurses-base",
+            "name": "ncurses-base",
+            "versionInfo": "6.4-4",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-ncurses-bin",
+            "name": "ncurses-bin",
+            "versionInfo": "6.4-4",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-passwd",
+            "name": "passwd",
+            "versionInfo": "1:4.13+dfsg1-1+b1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-perl-base",
+            "name": "perl-base",
+            "versionInfo": "5.36.0-7+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-sed",
+            "name": "sed",
+            "versionInfo": "4.9-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-sysvinit-utils",
+            "name": "sysvinit-utils",
+            "versionInfo": "3.06-4",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-tar",
+            "name": "tar",
+            "versionInfo": "1.34+dfsg-1.2+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-tzdata",
+            "name": "tzdata",
+            "versionInfo": "2024a-0+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-usr-is-merged",
+            "name": "usr-is-merged",
+            "versionInfo": "37~deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-util-linux",
+            "name": "util-linux",
+            "versionInfo": "2.38.1-5+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-util-linux-extra",
+            "name": "util-linux-extra",
+            "versionInfo": "2.38.1-5+deb12u1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-zlib1g",
+            "name": "zlib1g",
+            "versionInfo": "1:1.2.13.dfsg-1",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        },
+        {
+            "SPDXID": "SPDXRef-debian",
+            "name": "debian",
+            "versionInfo": "12",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "copyrightText": "NOASSERTION"
+        }
+    ]
+}
